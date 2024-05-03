@@ -50,9 +50,9 @@ The following table gives list of CAST AIP configuration where Extension has be
 | RDBMS | RDBMS version| has previously worked | in version of extension|
 |:-----------------------:|:------------------------------:|:-----------------------------:|:-----------------------------:|
 | CSS | 1 to 4 | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 4.0.0 | 
-| CSS | 1 | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 1.0 to 2.0.6 |
-| PostgreSQL | 9.2.x to 10+  | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 3.0.0 to 3.1.0 |
-| PostgreSQL | 9.2.x  | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 1.0 to 2.0.6 |
+| CSS | 1 |   | 1.0 to 2.0.6 |
+| PostgreSQL | 9.2.x to 10+  |   | 3.0.0 to 3.1.0 |
+| PostgreSQL | 9.2.x  |   | 1.0 to 2.0.6 |
 
 # 3. Prerequisites and Installation
 
