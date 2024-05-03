@@ -8,7 +8,7 @@ Welcome to the Natural-Adabas Extension wiki!
 
 # 1. Description
 This extension implements the OMG ASCRSM Standard Software Sustainability compliance indexes. The Extension should be used in the following situation:
-When an ASCRSM-based software sustainability standard compliance measurement is needed for the application. This is an evolution of standard Green IT index toward a precise standard, that is going to became part of ISO 5055.
+when an ASCRSM-based software sustainability standard compliance measurement is needed for the application. This is an evolution of standard Green IT index toward a precise standard, that is going to became part of ISO 5055.
 
 ## 1.1 Version
 
