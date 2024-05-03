@@ -162,12 +162,29 @@ Since the relationship between grade and compliance is complex and nonlinear, in
         res = float(compliance * ASCRSM_GFC_A3 + ASCRSM_GFC_B3)
 
 where:
+
 **First linear part**
+
 ASCRSM_GFC_A1 = 1.0
+
 ASCRSM_GFC_B1 = 0.0
+
 ASCRSM_GFC_TH1 = 0.5
+
 **Second linear part**
+
 ASCRSM_GFC_A2 = 0.6667
+
+ASCRSM_GFC_B2 = 0.1667
+
+ASCRSM_GFC_TH2 = 0.8
+
+**Third linear part**
+
+ASCRSM_GFC_A3 = 1.5
+
+ASCRSM_GFC_B3 = -0.5
+
 
 
 ## 4.2 Analysis Strategy
