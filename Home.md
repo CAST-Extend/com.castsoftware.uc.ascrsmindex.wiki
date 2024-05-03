@@ -90,9 +90,18 @@ Simply right click the "combined group" schema and then select Manage Extensions
 # 4. How to Use
 
 ## 4.1 Features and Environment
-* if your application contains Natural Adabas source code and you want to view these object types and their links with other objects then use this extension
-* This Extension will analyze Natural Adabas objects and the links between them
-* you can create a user defined universal analyzer job 
+The extension implements the following Business Criteria:
+
+| ID   | Description |
+| ------------- | ----------------- | 
+|2583000	|ASCRSM index: used for compliance to OMG ASCRSM standard v. 1.0 (compliance and grade)|
+|2583002	|Computed after snapshot, used to store the improvement margin (as 0-1 compliance)|
+|2583004	|Computed after snapshot, used to store the estimated effort to get to full ASCRSM compliance (as m/d value)|
+
+ASCRSM index is a flat average of the following ISO 5055 CWE Technical Criteria:
+
+
+
 
 ## 4.2 Analysis Strategy
 Nothing specific
