@@ -102,36 +102,36 @@ ASCRSM index is a flat average of the following ISO 5055 CWE Technical Criteria:
 
 |Description|TC ID
 | ------------- | ----------------- | 
-CWE-248 - Uncaught Exception	1061034
-CWE-252 - Unchecked Return Value	1061035
-CWE-390 - Detection of Error Condition Without Action	1061040
-CWE-391 - Unchecked Error Condition	1061041
-CWE-392 - Missing Report of Error Condition	1061042
-CWE-394 - Unexpected Status Code or Return Value	1061043
-CWE-401 - Missing Release of Memory after Effective Lifetime	1061044
-CWE-404 - Improper Resource Shutdown or Release	1061045
-CWE-424 - Improper Protection of Alternate Path	1061049
-CWE-459 - Incomplete Cleanup	1061053
-CWE-703 - Improper Check or Handling of Exceptional Conditions	1061080
-CWE-772 - Missing Release of Resource after Effective Lifetime	1061085
-CWE-775 - Missing Release of File Descriptor or Handle after Effective Lifetime	1061086
-CWE-833 - Deadlock	1061101
-CWE-835 - Loop with Unreachable Exit Condition ('Infinite Loop')	1061102
-CWE-1043 - Data Element Aggregating an Excessively Large Number of Non-Primitive Elements	1061107
-CWE-1046 - Creation of Immutable Text Using String Concatenation	1061109
-CWE-1049 - Excessive Data Query Operations in a Large Data Table	1061112
-CWE-1050 - Excessive Platform Resource Consumption within a Loop	1061113
-CWE-1051 - Initialization with Hard-Coded Network Resource Configuration Data	1061114
-CWE-1057 - Data Access Operations Outside of Expected Data Manager Component	1061118
-CWE-1060 - Excessive Number of Inefficient Server-Side Data Accesses	1061120
-CWE-1067 - Excessive Execution of Sequential Searches of Data Resource	1061124
-CWE-1072 - Data Resource Access without Use of Connection Pooling	1061126
-CWE-1073 - Non-SQL Invokable Control Element with Excessive Number of Data Resource Accesses	1061127
-CWE-1083 - Data Access from Outside Expected Data Manager Component	1061134
-CWE-1088 - Synchronous Access of Remote Resource without Timeout	1061139
-CWE-1089 - Large Data Table with Excessive Number of Indices	1061140
-CWE-1091 - Use of Object without Invoking Destructor Method	1061142
-CWE-1094 - Excessive Index Range Scan for a Data Resource	1061144
+|CWE-248 - Uncaught Exception	|1061034
+|CWE-252 - Unchecked Return Value	|1061035
+|CWE-390 - Detection of Error Condition Without Action	|1061040
+|CWE-391 - Unchecked Error Condition	|1061041
+|CWE-392 - Missing Report of Error Condition	|1061042
+|CWE-394 - Unexpected Status Code or Return Value	|1061043
+|CWE-401 - Missing Release of Memory after Effective Lifetime	|1061044
+|CWE-404 - Improper Resource Shutdown or Release	|1061045
+|CWE-424 - Improper Protection of Alternate Path	|1061049
+|CWE-459 - Incomplete Cleanup	|1061053
+|CWE-703 - Improper Check or Handling of Exceptional Conditions	|1061080
+|CWE-772 - Missing Release of Resource after Effective Lifetime	|1061085
+|CWE-775 - Missing Release of File Descriptor or Handle after Effective Lifetime	|1061086
+|CWE-833 - Deadlock	|1061101
+|CWE-835 - Loop with Unreachable Exit Condition ('Infinite Loop')	|1061102
+|CWE-1043 - Data Element Aggregating an Excessively Large Number of Non-Primitive Elements	|1061107
+|CWE-1046 - Creation of Immutable Text Using String Concatenation	|1061109
+|CWE-1049 - Excessive Data Query Operations in a Large Data Table	|1061112
+|CWE-1050 - Excessive Platform Resource Consumption within a Loop	|1061113
+|CWE-1051 - Initialization with Hard-Coded Network Resource Configuration Data	|1061114
+|CWE-1057 - Data Access Operations Outside of Expected Data Manager Component	|1061118
+|CWE-1060 - Excessive Number of Inefficient Server-Side Data Accesses	|1061120
+|CWE-1067 - Excessive Execution of Sequential Searches of Data Resource	|1061124
+|CWE-1072 - Data Resource Access without Use of Connection Pooling	|1061126
+|CWE-1073 - Non-SQL Invokable Control Element with Excessive Number of Data Resource Accesses	|1061127
+|CWE-1083 - Data Access from Outside Expected Data Manager Component	|1061134
+|CWE-1088 - Synchronous Access of Remote Resource without Timeout	|1061139
+|CWE-1089 - Large Data Table with Excessive Number of Indices	|1061140
+|CWE-1091 - Use of Object without Invoking Destructor Method	|1061142
+|CWE-1094 - Excessive Index Range Scan for a Data Resource	|1061144
 
 
 
