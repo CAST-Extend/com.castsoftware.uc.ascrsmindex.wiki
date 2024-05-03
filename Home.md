@@ -133,6 +133,41 @@ ASCRSM index is a flat average of the following ISO 5055 CWE Technical Criteria:
 |CWE-1091 - Use of Object without Invoking Destructor Method	|1061142
 |CWE-1094 - Excessive Index Range Scan for a Data Resource	|1061144
 
+Business Criteria can be displayed in Management Dashboard tiles as **qualityIndicators**:  
+
+* 2583000 can be visualized both as grade and compliance in tiles, even if the second mode is more appropriate. Anyway, they refer to the same quality model.
+* 2583002 must be visualized as compliance in tiles.
+* 2583004 must be visualized as grade in tiles.
+
+The extension contains template example for tiles, in “Dashboard” folder.
+
+### Improvement margin
+The estimated energy consumption reduction percentage (improvement margin) is computed using the following formula:
+
+**ASCRSM_GEARING*(max-kpi)/max**
+
+Where **kpi** is the value of ASCRSM and max is the maximum of the range (4 if OMG grade is used for **kpi**, 1 if a compliance is used for **kpi** ).  **ASCRSM_GEARING** is a gearing factor, default is 1.0.
+**ASCRSM_GEARING** can be tuned modifying file _parameters.xml_ (see below) in extension.
+It is possible to select whether to use grade or compliance by means of **ASCRSM_SAVING_MODE** parameter in _parameters.xml_ (see below) extension file:
+* **ASCRSM_SAVING_MODE_GRADE** (value 1)		Uses the ASCRSM grade (this is the default).
+* **ASCRSM_SAVING_MODE_COMPLIANCE** (value 2)	Uses the ASCRSM compliance.
+
+Since the relationship between grade and compliance is complex and nonlinear, in mode 2 (compliance) the compliance is not directly used in the formula, but it is corrected with a threshold-based polyline, with the same approach used in quality model. The polyline used is as follows:
+
+    if compliance <= ASCRSM_GFC_TH1: 
+        res = float(compliance * ASCRSM_GFC_A1 + ASCRSM_GFC_B1)
+    elif compliance <= ASCRSM_GFC_TH2:
+        res = float(compliance * ASCRSM_GFC_A2 + ASCRSM_GFC_B2)
+    else:
+        res = float(compliance * ASCRSM_GFC_A3 + ASCRSM_GFC_B3)
+
+where:
+**First linear part**
+ASCRSM_GFC_A1 = 1.0
+ASCRSM_GFC_B1 = 0.0
+ASCRSM_GFC_TH1 = 0.5
+**Second linear part**
+ASCRSM_GFC_A2 = 0.6667
 
 
 ## 4.2 Analysis Strategy
