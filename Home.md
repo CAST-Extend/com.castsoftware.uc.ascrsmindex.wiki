@@ -31,7 +31,7 @@ This extension provides the following support:
 
 | Knowledge Discovery | FP count  | Sizing | Quality |
 |:-------------------:|:---------:|:------:|:-------:|
-| ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)| 
+|  |  |  | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)| 
 
 # 2. Compatibility
 
