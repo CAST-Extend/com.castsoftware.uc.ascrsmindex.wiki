@@ -216,13 +216,13 @@ Where **violEffort** is the OMG Tech Debt effort for the violation V, **nViol** 
 For each file, all effort contribution from each violation type is summed. If the result is bigger than the estimated IFPUG creation effort for the file (see above), then this last value overrides and it’s used as result. 
 It is possible to select the algorithm by means of ASCRSM_EFFORT_MODE parameter in parameters.xml (see below) extension file:
 
-* ASCRSM_EFFORT_MODE_BASIC (value 1)	Uses the same criteria as OMG tech debt.
-* ASCRSM_EFFORT_MODE_WEIGHTED (value 2)	Uses the weighted OMG tech debt strategy (this is the default).
-* ASCRSM_EFFORT_MODE_BALANCED (value 3)	Computes the effort by file, always below the file rewriting effort.
+* **ASCRSM_EFFORT_MODE_BASIC** (value 1)	Uses the same criteria as OMG tech debt.
+* **ASCRSM_EFFORT_MODE_WEIGHTED** (value 2)	Uses the weighted OMG tech debt strategy (this is the default).
+* **ASCRSM_EFFORT_MODE_BALANCED** (value 3)	Computes the effort by file, always below the file rewriting effort.
 
 All methods are anyway computed, but only the selected one will affect business criteria. The other values are only listed in log files (post snapshot), for comparison purposes.
 
-**WARNING **:
+**WARNING** :
 If the effort computed through WEIGHTED or BALANCED method is zero, then by default the BASIC method is applied.
 
 
@@ -232,25 +232,10 @@ Nothing specific
 ## 4.3 Extension of Technology Coverage, with UA/UI
 Nothing specific
 
-### Packaging and delivering source code of specific technology
-Nothing specific
-
-### Analyzing source code of specific technology
-Nothing specific
-
 ## 4.4 Documentation History
 Nothing specific
 
 # 5. What results can be expected
-Nothing specific
-
-## 5.1 Outputs
-Nothing specific
-
-## 5.3 Links
-Nothing specific
-
-## 5.4 Quality Rules
 Nothing specific
 
 # 6. Known Limitations
@@ -263,7 +248,36 @@ The extension requires the following extensions to work:
 These constraints are declared in package file descriptor. 
 
 # 7. Components Present in the Package
-ASCRSM_CustomMetrics.xml
+* _ASCRSM_CustomMetrics.xml_ : this file contains the definition of the three additional business criteria explained above.
+* _Dashboards folder_ : this folder contains example of json chunks to show tiles in dashboards for displaying the measures.
+* _parameters.xml_ : In utility.py there are the default values for operating modes and computation tuning, but they are overridden if file parameters.xml exists in extension folder home. This can be modified to change default values for flags and gearing factors. Here is the default content:
+
+`<?xml version="1.0"?>`<br>
+`   <data>`<br>
+`       <parameter name="ASCRSM_EFFORT_MODE">`<br>
+`           <value>2</value>`<br>
+`       </parameter>`<br>
+`       <parameter name="ASCRSM_SAVING_MODE">`<br>
+`           <value>2</value>`<br>
+`       </parameter>`<br>
+`       <parameter name="ASCRSM_GEARING">`<br>
+`           <value>1.0</value>`<br>
+`       </parameter>`<br>
+`       <parameter name="IFPUG_GEARING">`<br>
+`           <value>80.0</value>`<br>
+`       </parameter>`<br>
+`       <parameter name="IFPUG_FPTOEFFORT">`<br>
+`           <value>0.58</value>`<br>
+`       </parameter>`<br>
+`       <parameter name="ASCRSM_VIOL_CONTRIB_RATIO">`<br>
+`           <value>0.3</value>`<br>
+`       </parameter>`<br>
+`       <parameter name="EFF_OVERLOAD">`<br>
+`           <value>1.0</value>`<br>
+`       </parameter>`<br>
+`   </data>`
+
+To avoid introducing issues in extension, it is recommended to use this file instead of modifying the Python code.
 
 # 8. Version of Documentation Used
 Version 2.1 of "Extension - Template description page" is used for this document.
