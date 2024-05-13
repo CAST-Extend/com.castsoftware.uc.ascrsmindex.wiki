@@ -12,17 +12,9 @@ when an ASCRSM-based software sustainability standard compliance measurement is 
 
 ## 1.1 Version
 
-* Version: 1.2.6
+* Version: 1.0.0
   * Date: May 2024
   * Key notes: Current published version.
-
-* Version: 1.2.4-1.2.5
-  * Date: May 2024
-  * Key notes: Error in icon pointer URL.
-
-* Version: 1.2.3 to 1.0.0
-  * Date: From November 2011
-  * Key notes: Not published, only field use for model tuning
 
 <a name="usecases"></a>
 ## 1.2 Use cases
