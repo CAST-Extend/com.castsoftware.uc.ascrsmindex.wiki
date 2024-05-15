@@ -12,13 +12,11 @@ when an ASCRSM-based software sustainability standard compliance measurement is 
 
 ## 1.1 Version
 
-* Version: 1.0.1
+* Version: 1.0.2
   * Date: May 2024
   * Key notes: Current published version.
 
-* Version: 1.0.0
-  * Date: May 2024
-  * Key notes: Preview version, nuspec file missing.
+Previous versions were bugged, then removed.
 
 <a name="usecases"></a>
 ## 1.2 Use cases
