@@ -236,9 +236,12 @@ Nothing specific
 Nothing specific
 
 # 5. What results can be expected
-Nothing specific
+The three business criteria values are available in snapshots data, do be treated as any other BC.
 
 # 6. Known Limitations
+Computation of 2583002 and 2583004 BC is done after snapshot. Due to this, any central schema consolidation will produce a reset of those BC to the default value (which is the value of 2583000 BC), for all snapshots.
+In case of consolidation (i.e. when deleting snapshots other than the last) it is necessary to restore all values of the above mentioned BCs to their original values, which can be saved in advance.
+In next versions some workarounds will be provided to address this issue.
 
 ## 6.1 Constraints
 
