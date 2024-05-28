@@ -244,20 +244,24 @@ The three business criteria values are available in snapshots data, do be treate
 Since saving and effort BC are computed after the snapshot, when a consolidation is executed (for instance when a snapshot other than the last is deleted) their values are reset to the default (which is the ASCRSM index value), for all the snapshots.
 To avoid this, a KPI backup table in central schema is maintained by the extension ( **ascrsm_metric_register** ), updated at any snapshot with latest values.
 So, there is always a way to restore all KPI values for ID 2583002 and ID 2583004 BCs (2583000 has no issues, since it is a standard compliance BC) after a consolidation.
+
 In extension's Tools folder there are some scripts that might help:
 
 **HealthDashboardAlign.ps1**
 _Usage_ : HealthDashboardAlign.ps1 <cast home path> <css address> <css port> <css user> <css pwd> <measure schema> <central schema>
+
 This must be used after maintenance activities, to re-align central with measure schema. It creates a log in the local folder.
 
 **ManageSupportTables.ps1**
 _Usage_: ManageSupportTables.ps1 <css address> <css port> <css user> <css password> <operation>
+
 Where operation can be:
   * createTable:		creates the ascrsm_metric_register table
   * regenerateTable:		regenerates the ascrsm_metric_register table
   * restoreSnapshots:		restores snapshot values from ascrsm_metric_register table
 
 This **can be used** to initially fill the ascrsm_metric_register if other snapshot with ASCRSM data is present in central. Extension installation (upgrade mode) should automatically do this task, but in case of maintenance it might be useful.
+
 This **must be used** for maintenance purpose and mostly after a consolidation, to restore snapshots’ ASCRSM data. The extension requires psycopg2-binary Python library installed on the system)
 
 ## 6.1 Constraints
