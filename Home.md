@@ -1,4 +1,4 @@
-Welcome to the Natural-Adabas Extension wiki!
+Welcome to the ASCRSM Standard Software Sustainability Extension wiki!
 
 >Target audience: This document is to be used in the use of Extension made available by the Community of CAST Users "Natural Adabas Extension" by IT professionals experienced in operating CAST AIP platform for Application analysis (for AI Admins that need to analyze applications which use BIRT Report Files).
 
