@@ -258,7 +258,7 @@ This must be used after maintenance activities, to re-align central with measure
 
 _Usage_: `ManageSupportTables.ps1 <css address> <css port> <css user> <css password> <operation>`
 
-Where operation can be:
+Where `operation` can be:
   * createTable:		creates the ascrsm_metric_register table
   * regenerateTable:		regenerates the ascrsm_metric_register table
   * restoreSnapshots:		restores snapshot values from ascrsm_metric_register table
