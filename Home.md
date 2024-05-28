@@ -248,12 +248,12 @@ So, there is always a way to restore all KPI values for ID 2583002 and ID 258300
 In extension's Tools folder there are some scripts that might help:
 
 **HealthDashboardAlign.ps1**
-_Usage_ : HealthDashboardAlign.ps1 <cast home path> <css address> <css port> <css user> <css pwd> <measure schema> <central schema>
+_Usage_ : HealthDashboardAlign.ps1 `<cast home path> <css address> <css port> <css user> <css pwd> <measure schema> <central schema>`
 
 This must be used after maintenance activities, to re-align central with measure schema. It creates a log in the local folder.
 
 **ManageSupportTables.ps1**
-_Usage_: ManageSupportTables.ps1 <css address> <css port> <css user> <css password> <operation>
+_Usage_: ManageSupportTables.ps1 `<css address>` `<css port>` `<css user> <css password> <operation>`
 
 Where operation can be:
   * createTable:		creates the ascrsm_metric_register table
