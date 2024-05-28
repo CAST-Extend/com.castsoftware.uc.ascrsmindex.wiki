@@ -259,9 +259,9 @@ This must be used after maintenance activities, to re-align central with measure
 _Usage_: `ManageSupportTables.ps1 <css address> <css port> <css user> <css password> <operation>`
 
 Where `operation` can be:
-  * createTable:		creates the ascrsm_metric_register table
-  * regenerateTable:		regenerates the ascrsm_metric_register table
-  * restoreSnapshots:		restores snapshot values from ascrsm_metric_register table
+  * `createTable`:		creates the ascrsm_metric_register table
+  * `regenerateTable`:		regenerates the ascrsm_metric_register table
+  * `restoreSnapshots`:		restores snapshot values from ascrsm_metric_register table
 
 This **can be used** to initially fill the ascrsm_metric_register if other snapshot with ASCRSM data is present in central. Extension installation (upgrade mode) should automatically do this task, but in case of maintenance it might be useful.
 
