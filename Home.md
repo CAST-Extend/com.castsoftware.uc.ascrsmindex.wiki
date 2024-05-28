@@ -59,7 +59,7 @@ The following table gives the complete list of technical prerequisites to be me
 * An installation of any compatible release of CAST AIP (see table above)
 
 ## 3.2. Installation Instructions
-Extension can be installed through these procedures
+Extension can be installed through these procedures:
 * Use Console extension configuration (global and application-specific)
   * Extension can be selected from avaliable resources, as any other extension
 * Use Extension Downloader and Server Manager
