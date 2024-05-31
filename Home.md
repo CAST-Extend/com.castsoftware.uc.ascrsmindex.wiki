@@ -11,9 +11,13 @@ This extension implements the OMG ASCRSM Standard Software Sustainability compl
 when an ASCRSM-based software sustainability standard compliance measurement is needed for the application. This is an evolution of standard Green IT index toward a precise standard, that is going to became part of ISO 5055.
 
 ## 1.1 Version
+* Version 1.1.1
+  * Date: May 2024
+  * Key notes: Current published version. Debug for non-blocking issue.
+
 * Version 1.1.0
   * Date: May 2024
-  * Key notes: Current published version. Workaround for consolidation issue.
+  * Key notes: Workaround for consolidation issue.
 
 * Version: 1.0.2
   * Date: May 2024.
