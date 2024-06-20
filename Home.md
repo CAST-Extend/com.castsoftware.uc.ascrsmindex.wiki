@@ -237,9 +237,7 @@ It is possible to select the algorithm by means of ASCRSM_EFFORT_MODE parameter 
 
 All methods 1, 2 and 3 are anyway computed, but only the selected one will affect business criteria. The other values are only listed in log files (post snapshot), for comparison purposes.
 
-**WARNING** :
-
-If the effort computed through WEIGHTED or BALANCED method is zero, then by default the BASIC method is applied.
+**WARNING** : _If the effort computed through WEIGHTED or BALANCED method is zero, then by default the BASIC method is applied_.
 
 The last method **ASCRSM_EFFORT_MODE_AUTO** considers all the 3 values from above methods, then compares results with a threshold computed with the following formula:
 
@@ -300,9 +298,7 @@ This **must be used** for maintenance purpose and mostly after a consolidation, 
 
 The operations **setEffortMode** and **setImprovementMode** are used to activate the application specific algorithm modes (overriding global parameter file).
 
-**WARNING** :
-
-Above scripts require both Powershell (latest) and Python (latest) installed on the system. For Python, you can simply add the path of CAST third-parties version of Python into the system path.
+**WARNING** : _Above scripts require both Powershell (latest) and Python (latest) installed on the system. For Python, you can simply add the path of CAST third-parties version of Python into the system path_.
 
 
 ## 6.1 Constraints
