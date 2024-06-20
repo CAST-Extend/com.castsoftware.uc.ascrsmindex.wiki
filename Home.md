@@ -11,6 +11,10 @@ This extension implements the OMG ASCRSM Standard Software Sustainability compl
 when an ASCRSM-based software sustainability standard compliance measurement is needed for the application. This is an evolution of standard Green IT index toward a precise standard, that is going to became part of ISO 5055.
 
 ## 1.1 Version
+* Version 1.1.3
+  * Date: June 2024
+  * Key notes: Current published version. Automatic effort mode and local parameters.
+
 * Version 1.1.2
   * Date: June 2024
   * Key notes: Current published version. Debug for non-blocking issue.
@@ -229,11 +233,24 @@ It is possible to select the algorithm by means of ASCRSM_EFFORT_MODE parameter 
 * **ASCRSM_EFFORT_MODE_BASIC** (value 1)	Uses the same criteria as OMG tech debt.
 * **ASCRSM_EFFORT_MODE_WEIGHTED** (value 2)	Uses the weighted OMG tech debt strategy (this is the default).
 * **ASCRSM_EFFORT_MODE_BALANCED** (value 3)	Computes the effort by file, always below the file rewriting effort.
+* **ASCRSM_EFFORT_MODE_AUTO** (value 4)	Automatic selection (see below).
 
-All methods are anyway computed, but only the selected one will affect business criteria. The other values are only listed in log files (post snapshot), for comparison purposes.
+All methods 1, 2 and 3 are anyway computed, but only the selected one will affect business criteria. The other values are only listed in log files (post snapshot), for comparison purposes.
 
 **WARNING** :
 If the effort computed through WEIGHTED or BALANCED method is zero, then by default the BASIC method is applied.
+
+The last method **ASCRSM_EFFORT_MODE_AUTO** considers all the 3 values from above methods, then compares results with a threshold computed with the following formula:
+
+**techDebtDays * ASCRSM_RATIO_TO_DEBT**
+
+where **techDebtDays** is the OMG Technical debt measure (ID 1062020) converted in man/days, and **ASCRSM_RATIO_TO_DEBT** is a gearing factor (default 0.05). The algorithm then chooses the method that produce the value which is closest to the threshold.
+
+
+**Model parameters, local and global configuraiìtion**
+
+The above mentioned configuration file _parameters.xml_ sets defaults for evaluation model parameters, namely those parameters are used for all applications using the extension.
+As an alternative, local parameters values (stored in central schema) can be used for each application, using a special parameter table which is designed for the purpose. The script **ManageSupportTables.ps1**, located in extension's Tools folder, and described below, can be used to activate that mode: if **setEffortMode** or **setImprovementMode** are used, then the local configuration overrides the configuration file, for a specific central schema.
 
 
 ## 4.2 Analysis Strategy
@@ -250,7 +267,7 @@ The three business criteria values are available in snapshots data, do be treate
 
 # 6. Known Limitations and Issues
 Since saving and effort BC are computed after the snapshot, when a consolidation is executed (for instance when a snapshot other than the last is deleted) their values are reset to the default (which is the ASCRSM index value), for all the snapshots.
-To avoid this, a KPI backup table in central schema is maintained by the extension ( **ascrsm_metric_register** ), updated at any snapshot with latest values.
+To avoid this, a KPI backup table in central schema is maintained by the extension ( **ascrsm_metric_register** ), updated at any snapshot with latest values. Also, another table ( **ascrsm_model_parameters** ) stores the algorithms’ configuration values.
 So, there is always a way to restore all KPI values for ID 2583002 and ID 2583004 BCs (2583000 has no issues, since it is a standard compliance BC) after a consolidation.
 
 In extension's Tools folder there are some scripts that might help:
@@ -270,10 +287,21 @@ Where `operation` can be:
   * `createTable`:		creates the ascrsm_metric_register table
   * `regenerateTable`:		regenerates the ascrsm_metric_register table
   * `restoreSnapshots`:		restores snapshot values from ascrsm_metric_register table
+  * `setEffortMode`:		Sets the effort computation mode for the application (possible values: BASIC, WEIGHTED, BALANCED, AUTO)
+  * `setImprovementMode`:	Sets the improvement computation mode for the application (possible values: GRADE, COMPLIANCE)
+
 
 This **can be used** to initially fill the ascrsm_metric_register if other snapshot with ASCRSM data is present in central. Extension installation (upgrade mode) should automatically do this task, but in case of maintenance it might be useful.
 
+As well, it **can be used** to set local (for an application only) values for effort and/or improvement computation models.
+
 This **must be used** for maintenance purpose and mostly after a consolidation, to restore snapshots’ ASCRSM data. The extension requires psycopg2-binary Python library installed on the system)
+
+The operations **setEffortMode** and **setImprovementMode** are used to activate the application specific algorithm modes (overriding global parameter file).
+
+**WARNING** :
+Above scripts require both Powershell (latest) and Python (latest) installed on the system. For Python, you can simply add the path of CAST third-parties version of Python into the system path.
+
 
 ## 6.1 Constraints
 
@@ -316,4 +344,5 @@ To avoid introducing issues in extension, it is recommended to use this file ins
 
 # 8. Version of Documentation Used
 Version 2.1 of "Extension - Template description page" is used for this document.
+
 
