@@ -238,6 +238,7 @@ It is possible to select the algorithm by means of ASCRSM_EFFORT_MODE parameter 
 All methods 1, 2 and 3 are anyway computed, but only the selected one will affect business criteria. The other values are only listed in log files (post snapshot), for comparison purposes.
 
 **WARNING** :
+
 If the effort computed through WEIGHTED or BALANCED method is zero, then by default the BASIC method is applied.
 
 The last method **ASCRSM_EFFORT_MODE_AUTO** considers all the 3 values from above methods, then compares results with a threshold computed with the following formula:
@@ -247,7 +248,7 @@ The last method **ASCRSM_EFFORT_MODE_AUTO** considers all the 3 values from abov
 where **techDebtDays** is the OMG Technical debt measure (ID 1062020) converted in man/days, and **ASCRSM_RATIO_TO_DEBT** is a gearing factor (default 0.05). The algorithm then chooses the method that produce the value which is closest to the threshold.
 
 
-**Model parameters, local and global configuraiìtion**
+**Model parameters, local and global configuration**
 
 The above mentioned configuration file _parameters.xml_ sets defaults for evaluation model parameters, namely those parameters are used for all applications using the extension.
 As an alternative, local parameters values (stored in central schema) can be used for each application, using a special parameter table which is designed for the purpose. The script **ManageSupportTables.ps1**, located in extension's Tools folder, and described below, can be used to activate that mode: if **setEffortMode** or **setImprovementMode** are used, then the local configuration overrides the configuration file, for a specific central schema.
@@ -300,6 +301,7 @@ This **must be used** for maintenance purpose and mostly after a consolidation, 
 The operations **setEffortMode** and **setImprovementMode** are used to activate the application specific algorithm modes (overriding global parameter file).
 
 **WARNING** :
+
 Above scripts require both Powershell (latest) and Python (latest) installed on the system. For Python, you can simply add the path of CAST third-parties version of Python into the system path.
 
 
