@@ -271,8 +271,16 @@ All related documentation can be found in the following file:
 ### Templates
 
 The folder
+
 \Dashboards
 
+Contains some templates that helps with showing ASCRSM indexes on Health and Engineering dashboards.
+
+The folder
+
+\Reports
+
+Contains report templates for DES categorization.
 
 
 ## 4.2 Analysis Strategy
