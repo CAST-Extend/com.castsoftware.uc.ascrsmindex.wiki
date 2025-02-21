@@ -11,6 +11,10 @@ This extension implements the OMG ASCRSM Standard Software Sustainability compl
 when an ASCRSM-based software sustainability standard compliance measurement is needed for the application. This is an evolution of standard Green IT index toward a precise standard, that is going to became part of ISO 5055.
 
 ## 1.1 Version
+* Version 1.2.2
+  * Date: February 2025
+  * Key notes: Includes Digital Energy Score
+
 * Version 1.2.1
   * Date: June 2024
   * Key notes: Current published version. Debug for AUTO mode.
@@ -254,6 +258,21 @@ where **techDebtDays** is the OMG Technical debt measure (ID 1062020) converted 
 
 The above mentioned configuration file _parameters.xml_ sets defaults for evaluation model parameters, namely those parameters are used for all applications using the extension.
 As an alternative, local parameters values (stored in central schema) can be used for each application, using a special parameter table which is designed for the purpose. The script **ManageSupportTables.ps1**, located in extension's Tools folder, and described below, can be used to activate that mode: if **setEffortMode** or **setImprovementMode** are used, then the local configuration overrides the configuration file, for a specific central schema.
+
+### Digital Energy Score
+
+The extension includes also some features to implement the Digital Energy Score (DES) categorization.
+Digital Energy Score is a categorization proposal for the software sustainability ranking of applications. The idea takes inspiration from the "Energy Label", mandatory in Europe since 2021 for all consumer electrical appliances and electrical / electronic equipment, which aims to classify products according to their electricity consumption, in order to orient the market towards increasingly energy-sustainable products.
+
+All related documentation can be found in the following file:
+
+\Doc\DES Details and Usage.pdf
+
+### Templates
+
+The folder
+\Dashboards
+
 
 
 ## 4.2 Analysis Strategy
