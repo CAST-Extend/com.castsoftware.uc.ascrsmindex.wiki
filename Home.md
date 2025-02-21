@@ -65,6 +65,8 @@ The following table gives list of CAST AIP configuration where Extension has be
 | 7.0.x |   | V2.1.1 |
 | 6.0.x to 6.3.x |    | 1.0 to 2.0.6 |
 
+Furthermore, in order to access DES visualization tile, versions from 2.13.1 of Healt/Health-Engineering dashboards are required.
+
 ## 2.2 Other Technology Compatibility
 ### 2.2.1 CSS/Postgres Compatibility
 | RDBMS | RDBMS version| has previously worked | in version of extension|
