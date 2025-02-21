@@ -261,6 +261,8 @@ As an alternative, local parameters values (stored in central schema) can be use
 
 ### Digital Energy Score
 
+<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ASCRSM/master/DES.png" alt="Compliance graph">
+
 The extension includes also some features to implement the Digital Energy Score (DES) categorization.
 Digital Energy Score is a categorization proposal for the software sustainability ranking of applications. The idea takes inspiration from the "Energy Label", mandatory in Europe since 2021 for all consumer electrical appliances and electrical / electronic equipment, which aims to classify products according to their electricity consumption, in order to orient the market towards increasingly energy-sustainable products.
 
