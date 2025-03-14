@@ -170,14 +170,14 @@ The extension contains template example for tiles, in “Dashboard” folder.
 
 Also, extension is provided with a report post-processor and ReportGenerator templates, which permit the automatic generation of Digital Energy Score / ASCRSM Compliance reports. Reports are located here:
 
-* ** \Report\Template_OnePager.docx ** This produces a one-pager report document
-* ** \Report\Template_Full.docx **     This produces a detailed compliance report
+* **\Report\Template_OnePager.docx** This produces a one-pager report document
+* **\Report\Template_Full.docx**     This produces a detailed compliance report
 
 In order to generate reports, the following steps must be followed:
 
 
 1. Feed CAST Report Generator with one of the two templates above
-2. Post process the result with the .NET Core application DESRepGen, which can be found in ** \Report\DESRepGen ** folder. Command line is as follows:
+2. Post process the result with the .NET Core application DESRepGen, which can be found in **\Report\DESRepGen** folder. Command line is as follows:
   a. For Windows environments:
 
      DESRepGen.exe  [--LogPath <Path to log folder>]
