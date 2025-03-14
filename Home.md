@@ -198,7 +198,7 @@ In order to generate reports, the following steps must be followed:
                            --InputReportPath 'Full path of report'
 
 
-If LogPath is not specified, then logging will be sent to terminal screen
+If LogPath is not specified, then logging will be sent to terminal screen.
 
 
 ### Improvement margin
