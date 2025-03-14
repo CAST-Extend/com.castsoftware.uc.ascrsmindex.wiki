@@ -178,19 +178,25 @@ In order to generate reports, the following steps must be followed:
 
 1. Feed CAST Report Generator with one of the two templates above
 2. Post process the result with the .NET Core application DESRepGen, which can be found in **\Report\DESRepGen** folder. Command line is as follows:
+
+
   a. For Windows environments:
 
-     DESRepGen.exe  [--LogPath <Path to log folder>]
-                    --LISAPath <Path to LISA folder>
-                    --AppName <Application name>
-                    --InputReportPath <Full path of report>
+
+     DESRepGen.exe  [--LogPath 'Path to log folder']
+                    --LISAPath 'Path to LISA folder'
+                    --AppName 'Application name'
+                    --InputReportPath 'Full path of report'
+
 
    b. For Linux environments (with .NET Core installed):
 
-      dotnet DESRepGen.dll [--LogPath <Path to log folder>]
-                           --LISAPath <Path to LISA folder>
-                           --AppName <Application name>
-                           --InputReportPath <Full path of report>
+
+      dotnet DESRepGen.dll [--LogPath 'Path to log folder']
+                           --LISAPath 'Path to LISA folder'
+                           --AppName 'Application name'
+                           --InputReportPath 'Full path of report'
+
 
 If LogPath is not specified, then logging will be sent to terminal screen
 
