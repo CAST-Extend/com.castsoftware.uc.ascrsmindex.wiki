@@ -11,9 +11,13 @@ This extension implements the OMG ASCRSM Standard Software Sustainability compl
 when an ASCRSM-based software sustainability standard compliance measurement is needed for the application. This is an evolution of standard Green IT index toward a precise standard, that is going to became part of ISO 5055.
 
 ## 1.1 Version
+* Version 1.2.4
+  * Date: March 2025
+  * Key notes: Include full automatic DES report generator
+
 * Version 1.2.2
   * Date: February 2025
-  * Key notes: Includes Digital Energy Score
+  * Key notes: Includes Digital Energy Score (DES)
 
 * Version 1.2.1
   * Date: June 2024
@@ -38,9 +42,8 @@ when an ASCRSM-based software sustainability standard compliance measurement is 
 * Version: 1.0.2
   * Date: May 2024.
 
-Previous versions were bugged, then removed.
+Previous versions, or unlisted versions, were bugged, then removed.
 
-<a name="usecases"></a>
 ## 1.2 Use cases
 
 This extension provides the following support:
@@ -164,6 +167,33 @@ Business Criteria can be displayed in Management Dashboard tiles as **qualityInd
 * 2583004 must be visualized as grade in tiles.
 
 The extension contains template example for tiles, in “Dashboard” folder.
+
+Also, extension is provided with a report post-processor and ReportGenerator templates, which permit the automatic generation of Digital Energy Score / ASCRSM Compliance reports. Reports are located here:
+
+* ** \Report\Template_OnePager.docx ** This produces a one-pager report document
+* ** \Report\Template_Full.docx **     This produces a detailed compliance report
+
+In order to generate reports, the following steps must be followed:
+
+
+1. Feed CAST Report Generator with one of the two templates above
+2. Post process the result with the .NET Core application DESRepGen, which can be found in ** \Report\DESRepGen ** folder. Command line is as follows:
+  a. For Windows environments:
+
+     DESRepGen.exe  [--LogPath <Path to log folder>]
+                    --LISAPath <Path to LISA folder>
+                    --AppName <Application name>
+                    --InputReportPath <Full path of report>
+
+   b. For Linux environments (with .NET Core installed):
+
+      dotnet DESRepGen.dll [--LogPath <Path to log folder>]
+                           --LISAPath <Path to LISA folder>
+                           --AppName <Application name>
+                           --InputReportPath <Full path of report>
+
+If LogPath is not specified, then logging will be sent to terminal screen
+
 
 ### Improvement margin
 The estimated energy consumption reduction percentage (improvement margin) is computed using the following formula:
