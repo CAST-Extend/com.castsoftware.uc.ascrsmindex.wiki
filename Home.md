@@ -213,12 +213,12 @@ If LogPath is not specified, then logging will be sent to terminal screen.
 
 Here you can find an example, using Report Generator CLI (ver. ≥ 1.13.0):
 
--- Generate base report (output_report.docx) using One-Pager template
+-- Generate base report (output_report.docx) using CAST Report Generator and DES One-Pager template:
 
 
      "C:\Program Files\Cast\ReportGenerator 1.27.0\CastReporting.Console.Core.exe" -webservice http://localhost:8080/HE/rest -username admin -password admin -application BIOGPT -template "C:\CASTMS\STAGING\Test\Template_One-Pager.docx" -file "C:\CASTMS\STAGING\Test\output_report.docx"
 
--- Post-Process report:
+-- Post-Process generated report:
 
 
      DESRepGen.exe --LogPath "C:\CASTMS\STAGING\Test" --LISAPath "C:\CASTMS\Storage\LISA" --AppName BIOGPT --InputReportPath "C:\CASTMS\STAGING\Test\output_report.docx"
